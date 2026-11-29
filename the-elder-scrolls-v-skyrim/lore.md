@@ -1,6 +1,8 @@
 # Lore, Influences & Character Journal (IT)
 Personal notes on the history of *The Elder Scrolls* franchise, its literary and esoteric meta-references, and the narrative journal of my character, Sumaya. Written in Italian alongside my first unmodded playthrough of *The Elder Scrolls V: Skyrim Special Edition*, with an English version planned once I switch to the original language.
 
+- [1. Scheda del franchise](#franchise)
+- [2. Il mio personaggio](#sumaya)
 - [Credits & License](#credits)
 - [Connect](#connect)
 
@@ -8,7 +10,7 @@ Personal notes on the history of *The Elder Scrolls* franchise, its literary and
 
 *Mappa di Tamriel (© Bethesda Softworks, via [UESP](https://en.uesp.net/wiki/File:LO-map-Tamriel_%28Oblivion_Codex_Compilation%29.jpg))*
 
-## Scheda del franchise
+## 1. Scheda del franchise <a id="franchise"></a>
 
 * **Sviluppatore:** Bethesda Game Studios (e ZeniMax Online Studios per *ESO*)
 * **Editore:** Bethesda Softworks
@@ -52,7 +54,7 @@ Personal notes on the history of *The Elder Scrolls* franchise, its literary and
 * **Frank Herbert (*Dune*):** la struttura delle Grandi Casate politiche dei Dunmer a Morrowind, il messianismo del Nerevarine, le distese desertiche/cineree e le creature gigantesche usate come trasporto (Silt Strider).
 * **Greg Stafford (*RuneQuest / Glorantha*):** il concetto di *Monomito*, i draghi legati allo scorrere del tempo e la mitologia comparata tra le diverse culture di Tamriel.
 
-## Il mio personaggio: Sumaya
+## 2. Il mio personaggio: Sumaya <a id="sumaya"></a>
 
 ### Introduzione e origini
 
