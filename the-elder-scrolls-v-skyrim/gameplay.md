@@ -4,6 +4,7 @@ I'm playing The Elder Scrolls V: Skyrim Special Edition (unmodded) with Dawnguar
 - [1. Farming Sets](#kit)
 - [2. Gilda dei Ladri](#guild)
 - [3. Ricettario Alchemico](#recipes)
+- [4. Le mie armi](#weapons)
 - [Credits & License](#credits)
 - [Connect](#connect)
 
@@ -132,6 +133,25 @@ Contatore lavoretti: `GetGlobalValue TGRMasterTotal`. I lavoretti (*radiant ques
 | **Fortifica oratoria** | Ali di farfalla, Cotone della tundra | 💰 |
 | **Fortifica armi a una mano e fortifica salute** | Artigli di orso, Fungo luminoso, Piume di falco | ⚔️ |
 | **Fortifica tiro** | Bacche di ginepro, Orecchio di elfo | 🏹 |
+
+## 4. Le mie armi <a id="weapons"></a>
+
+Ho impostato il personaggio come un guerriero versatile con stile ascia e scudo, dando priorità a **Parata**, **Armi a una mano**, **Incantamento**, **Alchimia** e **Forgiatura**. Ho dato alcuni perk ad arcieria per colpire a distanza e investito qualche livello anche sulla **Magicka** così da poter lanciare all'occorrenza magie di **Recupero**. Non uso magie di altro tipo. In combattimento alterno due asce a seconda della situazione: una in **Stalhrim** con incantamento di **Gelo** e una in **Minerale della Follia** con incantamento di **Fuoco**, entrambe potenziate tramite forgiatura e incantamento (con *Effetto Extra* e gemme dell'anima supreme).
+
+Ho scelto il nome delle asce in base alla lore che voglio costruire sul mio personaggio, approfondita nella sezione dedicata a [Sumaya](lore.md#sumaya).
+
+![Anteprima delle asce da combattimento](images/skyrim_combat_axes.gif)
+*Gif created with [ezgif.com](https://ezgif.com)*
+
+### Layl Alik'r (Leggendaria) — Stalhrim / Gelo + Trappola dell'anima
+- **Statistiche dallo screenshot:** Danni **386**, Peso **16**, Valore **7712**
+- **Incantamento:** infligge **36** punti di danno da gelo a salute e vigore, con possibilità di riempire una gemma dell'anima se il bersaglio muore entro 1 secondo
+- **Significato e scelta del nome:** *Layl* significa notte e Alik'r è il deserto da cui Sumaya probabilmente proviene. 
+
+### Nahar Alik'r (Leggendaria) — Minerale della Follia / Fuoco + Trappola dell'anima
+- **Statistiche dallo screenshot:** Danni **398**, Peso **22**, Valore **11829**
+- **Incantamento:** brucia il bersaglio infliggendo **36** punti di danno, con danni extra ai bersagli già in fiamme e possibilità di riempire una gemma dell'anima se il bersaglio muore entro 1 secondo
+- **Significato e scelta del nome:** *Nahar* fa significa giorno e Alik'r è il deserto da cui Sumaya probabilmente proviene. 
 
 ## Credits & License <a id="credits"></a>
 <!-- Aggiungo un'ancora HTML con id="credits" per avere un link più corto e far funzionare l'indice anche se cambio il titolo. Non è obbligatoria, GitHub ne crea una automaticamente -->
