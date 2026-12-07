@@ -4,6 +4,7 @@ Personal notes on the history of *The Elder Scrolls* franchise, its literary and
 - [1. Scheda del franchise](#franchise)
 - [2. Il mio personaggio](#sumaya)
 - [3. Divini e Daedra](#divini)
+- [4. Bibliografia Daedrica](#libri-daedra)
 - [Credits & License](#credits)
 - [Connect](#connect)
 
@@ -128,6 +129,40 @@ Nella cosmologia di *The Elder Scrolls*, Aedra (Divini) e Principi Daedrici sono
 ### Contaminazioni letterarie su Solstheim (*Dragonborn*)
 * **H.P. Lovecraft (*Weird Fiction*):** Apocrypha e Hermaeus Mora riprendono i cardini dell'orrore cosmico lovecraftiano: la conoscenza come forza che logora e conduce alla follia, entità tentacolari e abissali non "malvagie" in senso umano ma radicalmente indifferenti, e architetture opprimenti fatte di volumi interminabili e fluidi oscuri.
 * **Frank Herbert (*Dune*):** l'ecosistema di Solstheim richiama le dinamiche ambientali e culturali di Arrakis: distese di cenere vulcanica e venti polverosi, risorse locali rare e contese (come lo *Stalhrim*) e una comunità indigena (gli Skaal) legata da regole rigide e da un rapporto mistico con la propria terra.
+
+<a id="libri-daedra"></a>
+## 4. Bibliografia Daedrica: Testi sull'Oblivion e i Principi
+
+### Trattati generali sull'Oblivion e sui Daedra
+* ***The Book of Daedra*** - Compendio sui principali Principi Daedrici, le rispettive sfere d'influenza e i piani dell'Oblivion.
+* ***Aedra and Daedra*** - Breve testo sulle origini comuni e le differenze ontologiche tra Aedra e Daedra.
+* ***Spirit of the Daedra*** - Analisi scritta dal punto di vista di un Dremora sulla struttura dei clan, sull'immortalità daedrica e sul disprezzo verso i mortali.
+* ***The Darkest Darkness*** - Classificazione delle tipologie e dei ranghi dei Daedra minori (Scamp, Clannfear, Daedroth, Dremora, Atronach).
+* ***On Oblivion*** - Trattato sulle gerarchie daedriche e sui rischi legati all'evocazione e al vincolo dei Daedra minori.
+* ***Liminal Bridges*** - Studio tecnico sulle barriere tra Nirn e l'Oblivion e sul funzionamento dei portali sigillati.
+* ***Varieties of Faith in the Empire*** - Rassegna delle divinità venerate dalle varie culture di Tamriel, con ampio spazio al pantheon daedrico dei Dunmer.
+* ***The House of Troubles*** - Testo della tradizione Dunmer dedicato ai quattro Principi Daedrici considerati avversari e prove spirituali (Mehrunes Dagon, Malacath, Sheogorath, Molag Bal).
+* ***The Anticipations*** - Trattato sulla dottrina del Tribunale di Morrowind e sul ruolo di Azura, Boethiah e Mephala come "Anticipazioni".
+* ***Changed Ones*** - Resoconto mitologico legato a Boethiah, Malacath e alla trasformazione dei Chimer e degli Orsimer.
+
+### Testi dedicati ai singoli Principi Daedrici
+* **Azura:** *Azura and the Box*, *Invocation of Azura*.
+* **Boethiah:** *Boethiah's Proving*, *Boethiah's Pillow Book*.
+* **Clavicus Vile:** *Feyfolken* (Vol. I, II, III).
+* **Hermaeus Mora:** *The Doors of Oblivion*, *Fragmentae Artaeum*, *The Seven Fights of The Aldudagga* (menzioni indirette) e i sette *Black Books* (*The Winds of Change*, *Epistolary Acumen*, *The Sallow Regent*, *Filament and Filigree*, *The Hidden Twilight*, *Untold Legends*, *Waking Dreams*).
+* **Hircine:** *The Totems of Hircine*, *Physicalities of Werewolves*, *Hircine's Hunt*.
+* **Jyggalag:** *The Truth in Sequence* (Vol. 1-4, legati al culto dei Clockwork Apostles, citato anche in *On Oblivion* / lore di *Shivering Isles*).
+* **Malacath:** *The Code of Malacath*, *The True Nature of Orcs*.
+* **Mehrunes Dagon:** *Mythic Dawn Commentaries* (Vol. 1-4).
+* **Mephala:** *Fire and Darkness*, *The Black Glove*.
+* **Meridia:** *Exegesis of Merid-Nunda*, *The Song of Pelinal* (riferimenti).
+* **Molag Bal:** *Opusculus Lamae Bal ta Mezzamortie*, *The Legend of Red Eagle* (contesto storico/corruzione), *The House of Troubles*.
+* **Namira:** *Beggar Prince*.
+* **Nocturnal:** *The Nightingales* (Vol. 1-2), *Nightingales: Fact or Fiction?*.
+* **Peryite:** *Peryite's Blessing*, *The Four Suitors of Benitah* (menzione indiretta nelle tradizioni).
+* **Sanguine:** *Myths of Sheogorath* (confronti), *Varieties of Faith in the Empire* (voce dedicata).
+* **Sheogorath:** *16 Accords of Madness* (Vol. VI, IX, XII), *Myths of Sheogorath*, *Wabbajack*.
+* **Vaermina:** *The Dreamstride*.
 
 ## Credits & License <a id="credits"></a>
 
