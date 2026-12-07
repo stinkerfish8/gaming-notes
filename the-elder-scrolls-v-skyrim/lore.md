@@ -3,6 +3,7 @@ Personal notes on the history of *The Elder Scrolls* franchise, its literary and
 
 - [1. Scheda del franchise](#franchise)
 - [2. Il mio personaggio](#sumaya)
+- [3. Divini e Daedra](#divini)
 - [Credits & License](#credits)
 - [Connect](#connect)
 
@@ -105,6 +106,28 @@ Acquistai la mia terza magione e trasferii moglie, figlie e cane maldestro nel f
 Il Salone Heljarchen era perfetto per loro: una cucina spaziosa, una camera da letto lussuosa, un magazzino enorme, tanto spazio all'aperto e il sobrio, noioso inquietante Gregor a proteggerle. 
 
 Oriella penso sia la barda più irritante di tutta Skyrim, altro motivo per cui raramente faccio ritorno a questa dimora. Passo ogni tanto giusto per le crostate di Ysolda: a mani basse il cibo migliore di Skyrim, anche meglio di involtini dolci, creme cotte e bastoncini di zucchero rubati ai banchetti reali.
+
+## 3. Il Sapere e l'Abisso: Hermaeus Mora e il Divino su Solstheim <a id="divini"></a> 
+
+### Hermaeus Mora e la *Curiositas*
+* **Oltre i vizi capitali canonici:** i peccati capitali (come la gola) nascono dall'esasperazione di un impulso naturale. La brama di conoscenza fine a se stessa non ha un nome univoco nel canone, ma nella teologia medievale (Agostino, Tommaso d'Aquino) viene definita ***curiositas***: il desiderio smodato e disordinato di sapere tutto senza misura, spesso affiancato a espressioni come **bulimia cognitiva** o **concupiscenza intellettuale**.
+* **Indifferenza al posto della superbia:** a differenza della superbia - che presuppone un confronto, una rivalità o il desiderio di affermarsi sull'altro - Hermaeus Mora opera su una scala completamente aliena. Non è un Daedra sadico come Molag Bal o Boethiah: non prova piacere né dispiacere per il destino dei mortali. Il prezzo pagato da chi stringe patti con lui (come Miraak o lo sciamano Skaal) non è una punizione morale, ma l'effetto collaterale fisiologico del contatto umano con un sapere insostenibile.
+
+### Divini, Principi Daedrici e il rapporto con i mortali
+Nella cosmologia di *The Elder Scrolls*, Aedra (Divini) e Principi Daedrici sono *et'Ada*, spiriti primordiali la cui distanza ontologica dai mortali rende la morale umana irrilevante. Il loro atteggiamento verso l'umanità ricalca il rapporto tra **esseri umani e insetti/animali**:
+* **La prospettiva degli Skaal:** a differenza di chi cerca di forzare i segreti del mondo attraverso i Libri Neri, gli Skaal vivono in ascolto della natura e del Tutto-Creatore, accettando la propria finitezza e i limiti della condizione mortale senza cadere nella trappola dell'accumulo.
+* **Il paradosso cosmico:** nonostante i mortali siano percepiti come entità effimere, sia gli Aedra che i Daedra dipendono dal loro culto, dalle preghiere e dai campioni su Nirn per mantenere influenza sul piano fisico.
+
+| Entità (Aedra / Daedra) | Atteggiamento verso i mortali | Dinamica e parallelo |
+| :--- | :--- | :--- |
+| **Hermaeus Mora, Jyggalag** | **Indifferenza utilitaristica** | Osservazione distaccata; il mortale conta solo finché custodisce o produce un dato utile, poi torna rumore di fondo. |
+| **Molag Bal, Mehrunes Dagon, Boethiah** | **Crudeltà, dominio e sadismo** | Abuso attivo; sottomissione, tormento e conflitto usati per affermare il proprio potere su esseri inferiori. |
+| **Mara, Dibella, Stendarr, Azura, Meridia** | **Protettorato e benevolenza condizionata** | Tutela "pastorale": cura e protezione garantite finché c'è obbedienza e venerazione (simile al controllo sugli animali domestici). |
+| **Sheogorath, Sanguine, Clavicus Vile** | **Gioco e capriccio** | I mortali sono passatempi o giocattoli con cui spezzare la noia dell'eternità tramite desideri avvelenati o follia. |
+
+### Contaminazioni letterarie su Solstheim (*Dragonborn*)
+* **H.P. Lovecraft (*Weird Fiction*):** Apocrypha e Hermaeus Mora riprendono i cardini dell'orrore cosmico lovecraftiano: la conoscenza come forza che logora e conduce alla follia, entità tentacolari e abissali non "malvagie" in senso umano ma radicalmente indifferenti, e architetture opprimenti fatte di volumi interminabili e fluidi oscuri.
+* **Frank Herbert (*Dune*):** l'ecosistema di Solstheim richiama le dinamiche ambientali e culturali di Arrakis: distese di cenere vulcanica e venti polverosi, risorse locali rare e contese (come lo *Stalhrim*) e una comunità indigena (gli Skaal) legata da regole rigide e da un rapporto mistico con la propria terra.
 
 ## Credits & License <a id="credits"></a>
 
