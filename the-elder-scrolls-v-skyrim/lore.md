@@ -58,6 +58,8 @@ Personal notes on the history of *The Elder Scrolls* franchise, its literary and
 
 ## 2. Il mio personaggio: Sumaya <a id="sumaya"></a>
 
+![Sumaya in Redguard attire](https://images.steamusercontent.com/ugc/13435668557546925740/A1D451017D80760A81E04660AD5BE6E8BB1F09D4/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
+
 ### Introduzione e origini
 
 Ho iniziato la saga direttamente da Skyrim, scegliendo i Redguard per gusto estetico e culturale senza conoscere in anticipo il background di Hammerfell. Alla creazione del personaggio avevo solo la scheda di razza:
@@ -107,6 +109,11 @@ Acquistai la mia terza magione e trasferii moglie, figlie e cane maldestro nel f
 Il Salone Heljarchen era perfetto per loro: una cucina spaziosa, una camera da letto lussuosa, un magazzino enorme, tanto spazio all'aperto e il sobrio, noioso inquietante Gregor a proteggerle. 
 
 Oriella penso sia la barda più irritante di tutta Skyrim, altro motivo per cui raramente faccio ritorno a questa dimora. Passo ogni tanto giusto per le crostate di Ysolda: a mani basse il cibo migliore di Skyrim, anche meglio di involtini dolci, creme cotte e bastoncini di zucchero rubati ai banchetti reali.
+
+## Le mie armi principali
+
+![Anteprima delle asce da combattimento](images/skyrim_combat_axes.gif)
+*Gif created with [ezgif.com](https://ezgif.com)*
 
 ## 3. Il Sapere e l'Abisso: Hermaeus Mora e il Divino su Solstheim <a id="divini"></a> 
 
